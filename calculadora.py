@@ -1,21 +1,29 @@
 print("Seja bem-vindo à Calculadora em Python!")
 
-
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
 
-soma = numero1 + numero2
-print("A soma é:", soma)
+print("Menu de opções")
+print("1. Soma")
+print("2. Subtração")
+print("3. Multiplicação")
+print("4. Divisão")
+opcao = input("Digite a operação desejada: ")
 
-subtracao = numero1 - numero2
-print("A subtração é:", subtracao)
-
-multiplicacao = numero1 * numero2
-print("A multiplicação é:", multiplicacao)
-
-if numero2 != 0:
-    divisao = numero1 / numero2
-    print("A divisão é:", divisao)
+if opcao == "1":
+    resultado = numero1 + numero2
+    print("O resultado é:", resultado)
+elif opcao == "2":
+    resultado = numero1 - numero2
+    print("O resultado é:", resultado)
+elif opcao == "3":
+    resultado = numero1 * numero2
+    print("O resultado é:", resultado)
+elif opcao == "4":
+    if numero2 != 0:
+        resultado = numero1 / numero2
+        print("O resultado é:", resultado)
+    else:
+        print("Não é possível dividir por zero!")
 else:
-    print("Não é possível dividir por zero!")
-
+    print("opcao invalida")
