@@ -1,0 +1,1 @@
+print("Seja bem-vindo à Calculadora em Python!")
